@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Acervo público de apresentações, PDFs e outros materiais.">
+  <meta name="theme-color" content="#eff5ef">
+  <title>Acervo · ESALQ BR</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="acervo.js" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> ESALQ BR</a>
+    <a class="top-link" href="#arquivos">Arquivos</a>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <h1 id="titulo">Acervo <span>aberto.</span></h1>
+        <p>Apresentações, PDFs e outros materiais para abrir ou baixar a qualquer hora.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="orbit orbit-outer"></div>
+        <div class="orbit orbit-inner"></div>
+        <div class="sheet sheet-back"></div>
+        <div class="sheet sheet-middle"></div>
+        <div class="sheet sheet-front"><i></i><i></i><i></i><i></i></div>
+        <div class="art-spark">✦</div>
+      </div>
+    </section>
+
+    <section class="library" id="arquivos" aria-labelledby="arquivos-titulo">
+      <div class="section-heading">
+        <div><h2 id="arquivos-titulo">Arquivos</h2><p id="count" aria-live="polite"></p></div>
+        <div class="controls" hidden>
+          <label class="search"><span class="sr-only">Buscar arquivos</span><i aria-hidden="true"></i><input type="search" id="search" placeholder="Buscar arquivos"></label>
+          <label class="sort"><span class="sr-only">Ordenar arquivos</span><select id="sort"><option value="newest">Mais recentes</option><option value="oldest">Mais antigos</option></select></label>
+        </div>
+      </div>
+      <p class="state" id="state" role="status">Carregando arquivos…</p>
+      <ul class="file-list" id="file-list"></ul>
+      <div id="sentinel" aria-hidden="true"></div>
+      <button class="more" id="more" type="button" hidden>Carregar mais</button>
+      <noscript><p>Ative o JavaScript para navegar pelo acervo.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>ESALQ BR</span><a href="#titulo">Voltar ao topo</a></footer>
+
+  <template id="file-template">
+    <li class="file">
+      <span class="file-icon" aria-hidden="true"></span>
+      <div class="file-info"><h3></h3><p></p></div>
+      <div class="file-actions">
+        <a class="action open" target="_blank" rel="noopener">Abrir</a>
+        <a class="action download" download>Baixar</a>
+      </div>
+    </li>
+  </template>
+</body>
+</html>
